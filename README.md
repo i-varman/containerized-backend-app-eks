@@ -10,7 +10,7 @@ Containerized a Flask backend, pushed the image to Amazon ECR, and deployed it t
 
 Project link: [View Project](https://nextwork.ai/projects/090a4709-f1f4-5d95-ae4d-b8199bf808ed)
 
----
+
 
 ## Overview
 
