@@ -8,7 +8,7 @@ Containerized a Flask backend, pushed the image to Amazon ECR, and deployed it t
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-kubectl-326CE5)
 ![Docker](https://img.shields.io/badge/Docker-containerized-2496ED)
 
-> Guided project built with [NextWork](https://nextwork.ai). Project link: [View Project](https://nextwork.ai/projects/090a4709-f1f4-5d95-ae4d-b8199bf808ed)
+Project link: [View Project](https://nextwork.ai/projects/090a4709-f1f4-5d95-ae4d-b8199bf808ed)
 
 ---
 
@@ -215,6 +215,3 @@ aws ecr delete-repository --repository-name nextwork-flask-backend --force --reg
 **Imayavarman Senthilkumar**
 Email: i.varman.work@gmail.com
 
----
-
-*Built with [NextWork](https://nextwork.ai)*
